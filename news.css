@@ -1,0 +1,136 @@
+body{
+    font-style: arial;
+    background: black;
+}
+.animation-box{
+    width: 75%;
+    height: 27.5rem;
+    margin: 0 auto;
+    overflow: hidden;
+    position: relative;
+}
+.first-text{
+    font-size: 4.0rem;
+    color: white;
+    position: absolute;
+    left: 2.5rem;
+    top: 5rem;
+    opacity: 0;
+    animation-name: animatedletter1;
+    animation-duration: 5s;
+
+}
+.second-text{
+    font-size: 3.0rem;
+    color: white;
+    position: absolute;
+    
+    top: 8rem;
+    
+    animation-name: animatedletter2;
+    animation-duration: 5s;
+    animation-delay: 3s;
+}
+.third-text{
+    font-size: 2.0rem;
+    color: white;
+    position: absolute;
+    left: 45%;
+    top: 45%;
+   
+    animation-name: animatedletter3;
+    animation-duration: 5s;
+    animation-delay: 8s;
+    transform: rotate(-90deg);
+    white-space: nowrap;
+
+}
+.fourth-text{
+    font-size: 3.0rem;
+    color: rgb(240,68,68);
+    position: absolute;
+    left: 10%;
+    top: 10rem;
+    
+    animation-name: animatedletter4;
+    animation-duration: 10s;
+    animation-delay: 13.5s;
+}
+.fifth-text{
+    font-size: 3.5rem;
+    color: rgb(229,249,99);
+    position: absolute;
+    left: 5%;
+    bottom: 25%;
+    animation-name: animatedletter5;
+    animation-duration: 19.5s;
+    animation-delay: 17.5s;
+}
+
+@keyframes animatedletter1 {
+    0%{
+        top: -3rem;
+        opacity: 0;
+    }
+    75%{
+        top: 25%;
+        opacity: 1;
+    }
+    100%{
+        opacity: 0;
+    }
+}
+@keyframes animatedletter2 {
+    0%{
+        top: -3rem;
+        opacity: 0;
+    }
+    75%{
+        top: 45%;
+        opacity: 1;
+    }
+    100%{
+        opacity: 0;
+    }
+}
+@keyframes animatedletter3 {
+    0%{
+       top: -3rem;
+        opacity: 0;
+    }
+    75%{
+        top: 45%;
+        opacity: 1;
+    }
+    100%{
+        right: 10rem;
+        opacity: 0;
+    }
+}
+@keyframes animatedletter4 {
+    0%{
+        top: -3rem;
+        opacity: 0;
+    }
+    75%{
+        right: 10rem;
+        opacity: 1;
+    }
+    100%{
+        right: 10rem;
+        opacity: 0;
+    }
+}
+@keyframes animatedletter5 {
+    0%{
+        top: -3rem;
+        opacity: 0;
+    }
+    75%{
+        top: 25%;
+        opacity: 1;
+    }
+    100%{
+        opacity: 0;
+    }
+}
