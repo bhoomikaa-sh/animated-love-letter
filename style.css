@@ -47,3 +47,17 @@ width: 0;
 top: -5px;
 left: -120px;
 }
+.top{
+    position: absolute;
+    border-top: 105px solid #9163cb;
+    border-left: 125px solid transparent;
+    border-right: 125px solid transparent;
+    height: 0;
+    width: 0;
+    transform-origin:top ;
+    top: 0;
+    transition: 0.4s;
+}
+.envelope:hover .top {
+    transform: rotateX(160deg);
+}
