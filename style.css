@@ -1,67 +1,78 @@
-body{
+
+body {
     display: flex;
     align-items: center;
     justify-content: center;
     height: 100vh;
     background: #b784db;
 }
-.envelope{
+
+.envelope {
     position: relative;
     cursor: pointer;
 }
-.back{
+
+.back {
     position: relative;
     width: 250px;
     height: 200px;
     background: #6247aa;
 }
-.front{
+
+.front {
     position: absolute;
     border-right: 130px solid #815ac0;
     border-top: 100px solid transparent;
     border-bottom: 100px solid transparent;
     height: 0;
     width: 0;
-    top: 0;left: 120px;
+    top: 0;
+    left: 120px;
     z-index: 3;
 }
-.front:before{
-content: "";
-position: absolute;
-border-left: 130px solid #815ac0;
-border-bottom: 100px solid transparent;
-border-top: 100px solid transparent;
-height: 0;
-width: 0;
-top: -100px;
-left: -120px;
+
+.front:before {
+    content: "";
+    position: absolute;
+    border-left: 130px solid #815ac0;
+    border-bottom: 100px solid transparent;
+    border-top: 100px solid transparent;
+    height: 0;
+    width: 0;
+    top: -100px;
+    left: -120px;
 }
-.front:after{
+
+.front:after {
     content: '';
-position: absolute;
-border-left: 125px solid transparent;
-border-bottom: 105px solid #7251b5;
-border-right: 125px solid transparent;
-height: 0;
-width: 0;
-top: -5px;
-left: -120px;
+    position: absolute;
+    border-left: 125px solid transparent;
+    border-bottom: 105px solid #7251b5;
+    border-right: 125px solid transparent;
+    height: 0;
+    width: 0;
+    top: -5px;
+    left: -120px;
 }
-.top{
+
+.top {
     position: absolute;
     border-top: 105px solid #9163cb;
     border-left: 125px solid transparent;
     border-right: 125px solid transparent;
     height: 0;
     width: 0;
-    transform-origin:top ;
+    transform-origin: top;
     top: 0;
     transition: 0.4s;
+    z-index: 4;
 }
+
 .envelope:hover .top {
     transform: rotateX(160deg);
 }
-.letter{
+
+.letter {
     position: absolute;
     background: white;
     width: 230px;
@@ -69,18 +80,22 @@ left: -120px;
     top: 10px;
     left: 10px;
     transition: 0.2s;
+    z-index: 1;
 }
-.envelope:hover .letter{
+
+.envelope:hover .letter {
     transform: translateY(-100px);
-    z-index: 2;
+    z-index: 5;
 }
-.text1{
+
+.text1 {
     position: absolute;
     color: white;
     font-family: sans-serif;
-    top: -50%; 
+    top: -50%;
 }
-.text{
+
+.text {
     text-align: center;
     font-size: 17px;
     font-family: Arial, Helvetica, sans-serif;
@@ -89,11 +104,12 @@ left: -120px;
     color: black;
     position: relative;
     top: -20px;
-   left: 20px;
-
+    left: 20px;
+    z-index: 6;
 }
-/*---heart-----*/
-.heart{
+
+/* Heart */
+.heart {
     background-color: red;
     height: 70px;
     width: 70px;
@@ -102,21 +118,24 @@ left: -120px;
     left: 20px;
     transform: rotate(-45deg);
     box-shadow: -5px 10px 90px red;
-animation: animatedletter 0.6s linear infinite;
+    animation: animatedletter 0.6s linear infinite;
 }
 
-@keyframes animatedletter{
-    0%{
+@keyframes animatedletter {
+    0% {
         transform: rotate(-45deg) scale(1.05);
     }
-    70%{
+
+    70% {
         transform: rotate(-45deg) scale(1.0);
     }
-    100%{
+
+    100% {
         transform: rotate(-45deg) scale(0.8);
     }
 }
-.heart:before{
+
+.heart:before {
     content: '';
     position: absolute;
     height: 70px;
@@ -125,7 +144,8 @@ animation: animatedletter 0.6s linear infinite;
     top: -40px;
     border-radius: 50px;
 }
-.heart:after{
+
+.heart:after {
     content: '';
     position: absolute;
     height: 70px;
