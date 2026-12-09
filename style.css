@@ -26,5 +26,24 @@ body{
     z-index: 3;
 }
 .front:before{
-
+content: "";
+position: absolute;
+border-left: 130px solid #815ac0;
+border-bottom: 100px solid transparent;
+border-top: 100px solid transparent;
+height: 0;
+width: 0;
+top: -100px;
+left: -120px;
+}
+.front:after{
+    content: '';
+position: absolute;
+border-left: 125px solid transparent;
+border-bottom: 105px solid #7251b5;
+border-right: 125px solid transparent;
+height: 0;
+width: 0;
+top: -5px;
+left: -120px;
 }
